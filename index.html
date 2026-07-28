@@ -928,7 +928,6 @@ function startRealtimeSync(){
   window._sheetsPollTimer = setInterval(poll, 8000);
   fbUnsubscribe = () => { if(window._sheetsPollTimer){ clearInterval(window._sheetsPollTimer); window._sheetsPollTimer=null; } };
 }
-}
 
 async function saveToFirestore(rec){
   if(!SHEETS_WEBAPP_URL || SHEETS_WEBAPP_URL.startsWith('COLLER_')) return null;
