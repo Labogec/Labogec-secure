@@ -1,0 +1,20 @@
+{
+  "name": "LABOGEC QR Secure v4",
+  "short_name": "LABOGEC QR",
+  "description": "Gestion sécurisée des QR codes géotechniques — Base Google Sheets",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d2b8c",
+  "theme_color": "#005bff",
+  "lang": "fr",
+  "icons": [
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ],
+  "shortcuts": [
+    {"name":"Créer QR","url":"./index.html","description":"Générer un nouveau QR Code"},
+    {"name":"Scanner","url":"./index.html","description":"Scanner un QR Code"}
+  ],
+  "categories": ["utilities","productivity","business"]
+}
