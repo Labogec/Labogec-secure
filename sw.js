@@ -1,4 +1,4 @@
-const CACHE = 'labogec-v4-sheets-sw-v1';
+const CACHE = 'labogec-v4-sw-v1';
 const ASSETS = ['./', './index.html', './manifest.json',
   'https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js',
   'https://cdnjs.cloudflare.com/ajax/libs/jsQR/1.4.0/jsQR.min.js'];
@@ -18,9 +18,8 @@ self.addEventListener('activate', e => {
 
 self.addEventListener('fetch', e => {
   const url = new URL(e.request.url);
-  if (url.hostname.includes('script.google.com') ||
-      url.hostname.includes('google.com') ||
-      url.hostname.includes('googleapis.com')) return;
+  if (url.hostname.includes('firebase') || url.hostname.includes('gstatic') ||
+      url.hostname.includes('googleapis')) return;
   e.respondWith(
     caches.match(e.request).then(cached => {
       if (cached) return cached;

@@ -1,7 +1,7 @@
 {
   "name": "LABOGEC QR Secure v4",
   "short_name": "LABOGEC QR",
-  "description": "Gestion sécurisée des QR codes géotechniques — Base Google Sheets",
+  "description": "Gestion sécurisée des QR codes géotechniques — Base centrale Firebase",
   "start_url": "./index.html",
   "display": "standalone",
   "orientation": "portrait",
